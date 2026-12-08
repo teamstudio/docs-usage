@@ -5,6 +5,10 @@ This is a feature update to Usage, adding the ability to export usage data to CS
 Please refer to [Installing Teamstudio Usage](installing.md) for details on system requirements and installation. This page will be updated with any known issues and fixes as they become available.
 
 ## Fix List
+### Usage 1.1.1
+[13] Database sizes over 2Gb are displayed incorrectly  
+[14] Upgrade .NET 10 version
+
 ### Usage 1.1.0
 [ 1] Installer does not install Desktop/Start Menu shortcuts  
 [ 2] Build number is incorrect  
