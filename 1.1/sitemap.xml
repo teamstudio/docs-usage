@@ -1,129 +1,129 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <url>
-        <loc>https://docs2.teamstudio.com/docs-usage/1.1/</loc>
-        <lastmod>2026-03-11</lastmod>
+        <loc>None./</loc>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://docs2.teamstudio.com/docs-usage/1.1/"/>
-        <xhtml:link rel="alternate" hreflang="ja" href="https://docs2.teamstudio.com/docs-usage/1.1ja/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="None"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="Noneja/"/>
     </url>
     <url>
-        <loc>https://docs2.teamstudio.com/docs-usage/1.1/catalog/</loc>
-        <lastmod>2026-03-11</lastmod>
+        <loc>Nonecatalog/</loc>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://docs2.teamstudio.com/docs-usage/1.1/catalog/"/>
-        <xhtml:link rel="alternate" hreflang="ja" href="https://docs2.teamstudio.com/docs-usage/1.1ja/catalog/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Nonecatalog/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="Noneja/catalog/"/>
     </url>
     <url>
-        <loc>https://docs2.teamstudio.com/docs-usage/1.1/configuration/</loc>
-        <lastmod>2026-03-11</lastmod>
+        <loc>Noneconfiguration/</loc>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://docs2.teamstudio.com/docs-usage/1.1/configuration/"/>
-        <xhtml:link rel="alternate" hreflang="ja" href="https://docs2.teamstudio.com/docs-usage/1.1ja/configuration/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Noneconfiguration/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="Noneja/configuration/"/>
     </url>
     <url>
-        <loc>https://docs2.teamstudio.com/docs-usage/1.1/export/</loc>
-        <lastmod>2026-03-11</lastmod>
+        <loc>Noneexport/</loc>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://docs2.teamstudio.com/docs-usage/1.1/export/"/>
-        <xhtml:link rel="alternate" hreflang="ja" href="https://docs2.teamstudio.com/docs-usage/1.1ja/export/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Noneexport/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="Noneja/export/"/>
     </url>
     <url>
-        <loc>https://docs2.teamstudio.com/docs-usage/1.1/filters/</loc>
-        <lastmod>2026-03-11</lastmod>
+        <loc>Nonefilters/</loc>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://docs2.teamstudio.com/docs-usage/1.1/filters/"/>
-        <xhtml:link rel="alternate" hreflang="ja" href="https://docs2.teamstudio.com/docs-usage/1.1ja/filters/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Nonefilters/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="Noneja/filters/"/>
     </url>
     <url>
-        <loc>https://docs2.teamstudio.com/docs-usage/1.1/installing/</loc>
-        <lastmod>2026-03-11</lastmod>
+        <loc>Noneinstalling/</loc>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://docs2.teamstudio.com/docs-usage/1.1/installing/"/>
-        <xhtml:link rel="alternate" hreflang="ja" href="https://docs2.teamstudio.com/docs-usage/1.1ja/installing/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Noneinstalling/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="Noneja/installing/"/>
     </url>
     <url>
-        <loc>https://docs2.teamstudio.com/docs-usage/1.1/overview/</loc>
-        <lastmod>2026-03-11</lastmod>
+        <loc>Noneoverview/</loc>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://docs2.teamstudio.com/docs-usage/1.1/overview/"/>
-        <xhtml:link rel="alternate" hreflang="ja" href="https://docs2.teamstudio.com/docs-usage/1.1ja/overview/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Noneoverview/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="Noneja/overview/"/>
     </url>
     <url>
-        <loc>https://docs2.teamstudio.com/docs-usage/1.1/release/</loc>
-        <lastmod>2026-03-11</lastmod>
+        <loc>Nonerelease/</loc>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://docs2.teamstudio.com/docs-usage/1.1/release/"/>
-        <xhtml:link rel="alternate" hreflang="ja" href="https://docs2.teamstudio.com/docs-usage/1.1ja/release/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Nonerelease/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="Noneja/release/"/>
     </url>
     <url>
-        <loc>https://docs2.teamstudio.com/docs-usage/1.1/usage/</loc>
-        <lastmod>2026-03-11</lastmod>
+        <loc>Noneusage/</loc>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://docs2.teamstudio.com/docs-usage/1.1/usage/"/>
-        <xhtml:link rel="alternate" hreflang="ja" href="https://docs2.teamstudio.com/docs-usage/1.1ja/usage/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Noneusage/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="Noneja/usage/"/>
     </url>
     <url>
-        <loc>https://docs2.teamstudio.com/docs-usage/1.1/ja/</loc>
-        <lastmod>2026-03-11</lastmod>
+        <loc>Noneja/</loc>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ja" href="https://docs2.teamstudio.com/docs-usage/1.1/ja/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://docs2.teamstudio.com/docs-usage/1.1"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="Noneja/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="None"/>
     </url>
     <url>
-        <loc>https://docs2.teamstudio.com/docs-usage/1.1/ja/catalog/</loc>
-        <lastmod>2026-03-11</lastmod>
+        <loc>Noneja/catalog/</loc>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ja" href="https://docs2.teamstudio.com/docs-usage/1.1/ja/catalog/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://docs2.teamstudio.com/docs-usage/1.1catalog/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="Noneja/catalog/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Nonecatalog/"/>
     </url>
     <url>
-        <loc>https://docs2.teamstudio.com/docs-usage/1.1/ja/configuration/</loc>
-        <lastmod>2026-03-11</lastmod>
+        <loc>Noneja/configuration/</loc>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ja" href="https://docs2.teamstudio.com/docs-usage/1.1/ja/configuration/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://docs2.teamstudio.com/docs-usage/1.1configuration/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="Noneja/configuration/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Noneconfiguration/"/>
     </url>
     <url>
-        <loc>https://docs2.teamstudio.com/docs-usage/1.1/ja/export/</loc>
-        <lastmod>2026-03-11</lastmod>
+        <loc>Noneja/export/</loc>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ja" href="https://docs2.teamstudio.com/docs-usage/1.1/ja/export/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://docs2.teamstudio.com/docs-usage/1.1export/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="Noneja/export/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Noneexport/"/>
     </url>
     <url>
-        <loc>https://docs2.teamstudio.com/docs-usage/1.1/ja/filters/</loc>
-        <lastmod>2026-03-11</lastmod>
+        <loc>Noneja/filters/</loc>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ja" href="https://docs2.teamstudio.com/docs-usage/1.1/ja/filters/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://docs2.teamstudio.com/docs-usage/1.1filters/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="Noneja/filters/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Nonefilters/"/>
     </url>
     <url>
-        <loc>https://docs2.teamstudio.com/docs-usage/1.1/ja/installing/</loc>
-        <lastmod>2026-03-11</lastmod>
+        <loc>Noneja/installing/</loc>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ja" href="https://docs2.teamstudio.com/docs-usage/1.1/ja/installing/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://docs2.teamstudio.com/docs-usage/1.1installing/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="Noneja/installing/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Noneinstalling/"/>
     </url>
     <url>
-        <loc>https://docs2.teamstudio.com/docs-usage/1.1/ja/overview/</loc>
-        <lastmod>2026-03-11</lastmod>
+        <loc>Noneja/overview/</loc>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ja" href="https://docs2.teamstudio.com/docs-usage/1.1/ja/overview/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://docs2.teamstudio.com/docs-usage/1.1overview/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="Noneja/overview/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Noneoverview/"/>
     </url>
     <url>
-        <loc>https://docs2.teamstudio.com/docs-usage/1.1/ja/release/</loc>
-        <lastmod>2026-03-11</lastmod>
+        <loc>Noneja/release/</loc>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ja" href="https://docs2.teamstudio.com/docs-usage/1.1/ja/release/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://docs2.teamstudio.com/docs-usage/1.1release/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="Noneja/release/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Nonerelease/"/>
     </url>
     <url>
-        <loc>https://docs2.teamstudio.com/docs-usage/1.1/ja/usage/</loc>
-        <lastmod>2026-03-11</lastmod>
+        <loc>Noneja/usage/</loc>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ja" href="https://docs2.teamstudio.com/docs-usage/1.1/ja/usage/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://docs2.teamstudio.com/docs-usage/1.1usage/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="Noneja/usage/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Noneusage/"/>
     </url>
 </urlset>
